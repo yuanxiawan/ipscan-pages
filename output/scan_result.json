@@ -1,147 +1,147 @@
 {
-  "updated_at": "2026-12-06T13:00:58Z",
+  "updated_at": "2026-12-06T13:35:55Z",
   "source": "github-actions",
   "count": 20,
   "top": [
     {
-      "ip": "188.114.96.42",
-      "colo": "LAX",
+      "ip": "104.27.88.226",
+      "colo": "IAD",
       "loc": "US",
-      "delay_ms": 19.4,
-      "score": 104.01
+      "delay_ms": 17.5,
+      "score": 107.59
     },
     {
-      "ip": "172.64.67.153",
-      "colo": "LAX",
+      "ip": "104.16.51.225",
+      "colo": "IAD",
       "loc": "US",
-      "delay_ms": 22.1,
-      "score": 102.66
+      "delay_ms": 18.0,
+      "score": 104.87
     },
     {
-      "ip": "188.114.98.230",
-      "colo": "LAX",
+      "ip": "104.17.100.109",
+      "colo": "IAD",
       "loc": "US",
-      "delay_ms": 19.5,
-      "score": 102.23
-    },
-    {
-      "ip": "188.114.98.190",
-      "colo": "LAX",
-      "loc": "US",
-      "delay_ms": 20.1,
-      "score": 101.77
+      "delay_ms": 17.0,
+      "score": 104.07
     },
     {
       "ip": "188.114.97.94",
-      "colo": "LAX",
+      "colo": "IAD",
       "loc": "US",
-      "delay_ms": 21.4,
-      "score": 101.41
+      "delay_ms": 18.7,
+      "score": 100.5
     },
     {
-      "ip": "104.27.22.89",
-      "colo": "LAX",
+      "ip": "172.66.205.214",
+      "colo": "IAD",
       "loc": "US",
-      "delay_ms": 21.7,
-      "score": 100.85
+      "delay_ms": 21.6,
+      "score": 99.56
     },
     {
-      "ip": "104.19.201.104",
-      "colo": "LAX",
+      "ip": "104.24.58.32",
+      "colo": "IAD",
       "loc": "US",
-      "delay_ms": 21.9,
-      "score": 99.84
-    },
-    {
-      "ip": "104.27.76.4",
-      "colo": "LAX",
-      "loc": "US",
-      "delay_ms": 20.2,
-      "score": 99.22
-    },
-    {
-      "ip": "104.27.127.94",
-      "colo": "LAX",
-      "loc": "US",
-      "delay_ms": 21.5,
-      "score": 98.07
-    },
-    {
-      "ip": "141.101.121.215",
-      "colo": "LAX",
-      "loc": "US",
-      "delay_ms": 21.1,
-      "score": 97.65
-    },
-    {
-      "ip": "104.16.229.211",
-      "colo": "LAX",
-      "loc": "US",
-      "delay_ms": 22.7,
-      "score": 97.51
-    },
-    {
-      "ip": "104.16.143.0",
-      "colo": "LAX",
-      "loc": "US",
-      "delay_ms": 21.3,
-      "score": 96.73
-    },
-    {
-      "ip": "104.18.38.104",
-      "colo": "LAX",
-      "loc": "US",
-      "delay_ms": 24.6,
-      "score": 93.26
-    },
-    {
-      "ip": "104.17.86.98",
-      "colo": "LAX",
-      "loc": "US",
-      "delay_ms": 17.9,
-      "score": 88.85
-    },
-    {
-      "ip": "104.27.84.72",
-      "colo": "LAX",
-      "loc": "US",
-      "delay_ms": 15.6,
-      "score": 88.32
-    },
-    {
-      "ip": "104.24.143.55",
-      "colo": "LAX",
-      "loc": "US",
-      "delay_ms": 18.4,
-      "score": 87.17
-    },
-    {
-      "ip": "188.114.96.9",
-      "colo": "LAX",
-      "loc": "US",
-      "delay_ms": 16.3,
-      "score": 86.36
-    },
-    {
-      "ip": "188.114.98.112",
-      "colo": "LAX",
-      "loc": "US",
-      "delay_ms": 15.4,
-      "score": 85.62
-    },
-    {
-      "ip": "104.27.3.119",
-      "colo": "LAX",
-      "loc": "US",
-      "delay_ms": 15.4,
-      "score": 85.19
+      "delay_ms": 18.3,
+      "score": 98.52
     },
     {
       "ip": "104.27.44.91",
-      "colo": "LAX",
+      "colo": "IAD",
+      "loc": "US",
+      "delay_ms": 18.4,
+      "score": 96.89
+    },
+    {
+      "ip": "172.67.144.54",
+      "colo": "IAD",
+      "loc": "US",
+      "delay_ms": 20.4,
+      "score": 96.43
+    },
+    {
+      "ip": "104.27.13.20",
+      "colo": "IAD",
+      "loc": "US",
+      "delay_ms": 19.3,
+      "score": 96.04
+    },
+    {
+      "ip": "104.24.215.249",
+      "colo": "IAD",
+      "loc": "US",
+      "delay_ms": 21.0,
+      "score": 95.03
+    },
+    {
+      "ip": "104.18.181.166",
+      "colo": "IAD",
+      "loc": "US",
+      "delay_ms": 21.8,
+      "score": 94.71
+    },
+    {
+      "ip": "188.114.97.85",
+      "colo": "IAD",
+      "loc": "US",
+      "delay_ms": 21.4,
+      "score": 94.63
+    },
+    {
+      "ip": "140.82.113.11",
+      "colo": "UNK",
+      "loc": "UNK",
+      "delay_ms": 10.7,
+      "score": 91.47
+    },
+    {
+      "ip": "104.27.22.146",
+      "colo": "IAD",
+      "loc": "US",
+      "delay_ms": 14.4,
+      "score": 91.35
+    },
+    {
+      "ip": "188.114.96.42",
+      "colo": "IAD",
+      "loc": "US",
+      "delay_ms": 13.2,
+      "score": 88.88
+    },
+    {
+      "ip": "104.25.148.77",
+      "colo": "IAD",
+      "loc": "US",
+      "delay_ms": 19.1,
+      "score": 87.65
+    },
+    {
+      "ip": "141.101.123.31",
+      "colo": "IAD",
+      "loc": "US",
+      "delay_ms": 14.9,
+      "score": 86.65
+    },
+    {
+      "ip": "104.27.56.214",
+      "colo": "IAD",
+      "loc": "US",
+      "delay_ms": 19.8,
+      "score": 85.92
+    },
+    {
+      "ip": "172.64.67.153",
+      "colo": "IAD",
       "loc": "US",
       "delay_ms": 18.3,
-      "score": 84.56
+      "score": 85.53
+    },
+    {
+      "ip": "104.27.127.94",
+      "colo": "IAD",
+      "loc": "US",
+      "delay_ms": 20.1,
+      "score": 85.2
     }
   ]
 }
