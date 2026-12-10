@@ -1,147 +1,147 @@
 {
-  "updated_at": "2026-12-10T19:45:39Z",
+  "updated_at": "2026-12-10T19:58:43Z",
   "source": "github-actions",
   "count": 20,
   "top": [
     {
-      "ip": "188.114.97.108",
-      "colo": "SEA",
-      "loc": "US",
-      "delay_ms": 12.8,
-      "score": 104.78
-    },
-    {
-      "ip": "104.17.194.222",
-      "colo": "SEA",
-      "loc": "US",
-      "delay_ms": 21.4,
-      "score": 103.3
-    },
-    {
-      "ip": "104.27.22.146",
-      "colo": "SEA",
-      "loc": "US",
-      "delay_ms": 21.6,
-      "score": 102.61
-    },
-    {
-      "ip": "188.114.96.34",
-      "colo": "SEA",
-      "loc": "US",
-      "delay_ms": 20.4,
-      "score": 101.35
-    },
-    {
-      "ip": "104.20.3.236",
-      "colo": "SEA",
-      "loc": "US",
-      "delay_ms": 20.5,
-      "score": 99.81
-    },
-    {
-      "ip": "188.114.98.230",
-      "colo": "SEA",
-      "loc": "US",
-      "delay_ms": 18.2,
-      "score": 99.49
-    },
-    {
-      "ip": "104.18.115.90",
-      "colo": "SEA",
-      "loc": "US",
-      "delay_ms": 17.7,
-      "score": 98.86
-    },
-    {
       "ip": "188.114.96.42",
-      "colo": "SEA",
+      "colo": "DFW",
       "loc": "US",
-      "delay_ms": 19.2,
-      "score": 98.27
+      "delay_ms": 42.1,
+      "score": 80.35
     },
     {
-      "ip": "104.17.251.14",
-      "colo": "SEA",
+      "ip": "104.24.143.55",
+      "colo": "DFW",
       "loc": "US",
-      "delay_ms": 20.6,
-      "score": 98.22
+      "delay_ms": 34.2,
+      "score": 66.16
+    },
+    {
+      "ip": "104.18.6.112",
+      "colo": "DFW",
+      "loc": "US",
+      "delay_ms": 34.9,
+      "score": 65.01
+    },
+    {
+      "ip": "104.24.215.249",
+      "colo": "DFW",
+      "loc": "US",
+      "delay_ms": 41.8,
+      "score": 59.46
+    },
+    {
+      "ip": "188.114.98.190",
+      "colo": "DFW",
+      "loc": "US",
+      "delay_ms": 31.8,
+      "score": 58.2
+    },
+    {
+      "ip": "104.19.5.67",
+      "colo": "DFW",
+      "loc": "US",
+      "delay_ms": 32.9,
+      "score": 57.08
+    },
+    {
+      "ip": "188.114.96.98",
+      "colo": "DFW",
+      "loc": "US",
+      "delay_ms": 34.9,
+      "score": 56.89
     },
     {
       "ip": "104.27.204.182",
-      "colo": "SEA",
+      "colo": "DFW",
       "loc": "US",
-      "delay_ms": 18.4,
-      "score": 96.92
+      "delay_ms": 29.4,
+      "score": 53.2
+    },
+    {
+      "ip": "188.114.99.130",
+      "colo": "DFW",
+      "loc": "US",
+      "delay_ms": 28.5,
+      "score": 52.81
     },
     {
       "ip": "104.24.23.35",
-      "colo": "SEA",
+      "colo": "DFW",
       "loc": "US",
-      "delay_ms": 21.1,
-      "score": 96.54
+      "delay_ms": 30.4,
+      "score": 51.31
     },
     {
-      "ip": "104.27.97.82",
-      "colo": "SEA",
+      "ip": "141.101.114.165",
+      "colo": "DFW",
       "loc": "US",
-      "delay_ms": 23.3,
-      "score": 94.88
+      "delay_ms": 32.7,
+      "score": 51.29
     },
     {
-      "ip": "104.27.76.4",
-      "colo": "SEA",
+      "ip": "141.101.121.215",
+      "colo": "DFW",
       "loc": "US",
-      "delay_ms": 22.5,
-      "score": 94.42
+      "delay_ms": 32.3,
+      "score": 51.0
     },
     {
-      "ip": "188.114.98.112",
-      "colo": "SEA",
+      "ip": "104.27.81.83",
+      "colo": "DFW",
       "loc": "US",
-      "delay_ms": 20.3,
-      "score": 94.41
+      "delay_ms": 31.4,
+      "score": 50.45
     },
     {
-      "ip": "104.27.58.73",
-      "colo": "SEA",
+      "ip": "104.16.39.143",
+      "colo": "DFW",
       "loc": "US",
-      "delay_ms": 20.9,
-      "score": 94.07
+      "delay_ms": 32.1,
+      "score": 49.92
+    },
+    {
+      "ip": "141.101.121.184",
+      "colo": "DFW",
+      "loc": "US",
+      "delay_ms": 32.1,
+      "score": 49.91
     },
     {
       "ip": "104.27.13.20",
-      "colo": "SEA",
+      "colo": "DFW",
       "loc": "US",
-      "delay_ms": 26.3,
-      "score": 93.95
+      "delay_ms": 32.3,
+      "score": 49.82
     },
     {
-      "ip": "104.17.86.98",
-      "colo": "SEA",
+      "ip": "104.19.124.69",
+      "colo": "DFW",
       "loc": "US",
-      "delay_ms": 21.7,
-      "score": 93.33
+      "delay_ms": 32.4,
+      "score": 49.69
     },
     {
-      "ip": "104.17.143.217",
-      "colo": "SEA",
+      "ip": "104.27.42.252",
+      "colo": "DFW",
       "loc": "US",
-      "delay_ms": 23.3,
-      "score": 93.12
+      "delay_ms": 32.5,
+      "score": 49.66
     },
     {
-      "ip": "104.20.8.11",
-      "colo": "SEA",
+      "ip": "104.17.62.79",
+      "colo": "DFW",
       "loc": "US",
-      "delay_ms": 23.4,
-      "score": 93.02
+      "delay_ms": 32.6,
+      "score": 49.58
     },
     {
-      "ip": "172.64.187.92",
-      "colo": "SEA",
+      "ip": "188.114.97.108",
+      "colo": "DFW",
       "loc": "US",
-      "delay_ms": 22.5,
-      "score": 91.87
+      "delay_ms": 32.7,
+      "score": 49.52
     }
   ]
 }
