@@ -1,147 +1,147 @@
 {
-  "updated_at": "2026-12-21T03:10:18Z",
+  "updated_at": "2026-12-21T03:40:33Z",
   "source": "github-actions",
   "count": 20,
   "top": [
     {
-      "ip": "141.101.115.228",
-      "colo": "ORD",
-      "loc": "US",
-      "delay_ms": 11.6,
-      "score": 109.8
-    },
-    {
-      "ip": "141.101.121.215",
-      "colo": "ORD",
-      "loc": "US",
-      "delay_ms": 18.8,
-      "score": 107.7
-    },
-    {
-      "ip": "104.27.112.18",
-      "colo": "ORD",
-      "loc": "US",
-      "delay_ms": 17.6,
-      "score": 107.01
-    },
-    {
-      "ip": "141.101.123.31",
-      "colo": "ORD",
-      "loc": "US",
-      "delay_ms": 16.8,
-      "score": 105.87
-    },
-    {
-      "ip": "104.19.124.69",
-      "colo": "ORD",
-      "loc": "US",
-      "delay_ms": 15.0,
-      "score": 105.56
-    },
-    {
       "ip": "104.25.102.246",
       "colo": "ORD",
       "loc": "US",
-      "delay_ms": 15.1,
-      "score": 105.28
+      "delay_ms": 16.7,
+      "score": 111.81
     },
     {
-      "ip": "188.114.98.190",
+      "ip": "104.20.38.241",
       "colo": "ORD",
       "loc": "US",
-      "delay_ms": 16.3,
-      "score": 105.07
+      "delay_ms": 14.8,
+      "score": 108.75
     },
     {
       "ip": "104.20.3.236",
       "colo": "ORD",
       "loc": "US",
+      "delay_ms": 13.4,
+      "score": 107.25
+    },
+    {
+      "ip": "104.24.134.229",
+      "colo": "ORD",
+      "loc": "US",
+      "delay_ms": 15.0,
+      "score": 105.82
+    },
+    {
+      "ip": "104.27.56.214",
+      "colo": "ORD",
+      "loc": "US",
+      "delay_ms": 17.0,
+      "score": 104.1
+    },
+    {
+      "ip": "104.27.117.189",
+      "colo": "ORD",
+      "loc": "US",
       "delay_ms": 17.2,
-      "score": 101.55
+      "score": 103.24
     },
     {
-      "ip": "141.101.120.248",
+      "ip": "104.27.88.226",
       "colo": "ORD",
       "loc": "US",
-      "delay_ms": 15.9,
-      "score": 101.3
+      "delay_ms": 14.9,
+      "score": 102.06
     },
     {
-      "ip": "104.27.127.94",
+      "ip": "188.114.96.9",
       "colo": "ORD",
       "loc": "US",
-      "delay_ms": 17.4,
-      "score": 101.19
+      "delay_ms": 15.1,
+      "score": 101.68
     },
     {
-      "ip": "104.27.84.72",
+      "ip": "104.19.124.69",
       "colo": "ORD",
       "loc": "US",
-      "delay_ms": 17.9,
-      "score": 100.84
-    },
-    {
-      "ip": "188.114.96.93",
-      "colo": "ORD",
-      "loc": "US",
-      "delay_ms": 18.3,
-      "score": 100.65
-    },
-    {
-      "ip": "104.18.164.42",
-      "colo": "ORD",
-      "loc": "US",
-      "delay_ms": 19.8,
-      "score": 99.92
+      "delay_ms": 21.0,
+      "score": 101.02
     },
     {
       "ip": "104.27.44.91",
       "colo": "ORD",
       "loc": "US",
-      "delay_ms": 17.2,
-      "score": 98.29
+      "delay_ms": 20.5,
+      "score": 100.68
     },
     {
-      "ip": "104.27.76.4",
+      "ip": "104.27.112.18",
       "colo": "ORD",
       "loc": "US",
-      "delay_ms": 19.4,
-      "score": 97.74
+      "delay_ms": 22.0,
+      "score": 99.68
     },
     {
       "ip": "188.114.99.130",
       "colo": "ORD",
       "loc": "US",
-      "delay_ms": 20.9,
-      "score": 96.75
+      "delay_ms": 26.6,
+      "score": 98.9
     },
     {
-      "ip": "104.27.23.225",
+      "ip": "188.114.96.98",
       "colo": "ORD",
       "loc": "US",
-      "delay_ms": 27.8,
-      "score": 94.2
+      "delay_ms": 8.4,
+      "score": 97.58
     },
     {
-      "ip": "104.27.12.195",
+      "ip": "188.114.97.85",
       "colo": "ORD",
       "loc": "US",
-      "delay_ms": 22.3,
-      "score": 94.07
+      "delay_ms": 20.5,
+      "score": 94.88
     },
     {
-      "ip": "172.64.67.153",
+      "ip": "141.101.123.31",
       "colo": "ORD",
       "loc": "US",
-      "delay_ms": 26.0,
-      "score": 89.85
+      "delay_ms": 9.1,
+      "score": 93.88
     },
     {
-      "ip": "104.24.23.35",
+      "ip": "104.17.143.217",
       "colo": "ORD",
       "loc": "US",
       "delay_ms": 11.2,
-      "score": 89.8
+      "score": 91.54
+    },
+    {
+      "ip": "104.27.22.89",
+      "colo": "ORD",
+      "loc": "US",
+      "delay_ms": 13.9,
+      "score": 91.45
+    },
+    {
+      "ip": "104.27.94.166",
+      "colo": "ORD",
+      "loc": "US",
+      "delay_ms": 16.4,
+      "score": 87.66
+    },
+    {
+      "ip": "104.25.148.77",
+      "colo": "ORD",
+      "loc": "US",
+      "delay_ms": 17.1,
+      "score": 87.47
+    },
+    {
+      "ip": "104.27.13.20",
+      "colo": "ORD",
+      "loc": "US",
+      "delay_ms": 19.1,
+      "score": 87.12
     }
   ]
 }
