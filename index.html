@@ -6,124 +6,92 @@
 <title>GH Deploy · 优选 IP</title>
 <style>
   :root{
-    --bg:#0b0d12; --panel:#12151d; --panel2:#191d27; --fg:#edf1f7; --muted:#98a2b3;
-    --accent:#72a5ff; --accent2:#9c7cff; --good:#43dda4; --warn:#f2c46d; --bad:#ff7185; --line:#252a37;
-    --chip:#242a38;
+    --bg:#0f1117; --panel:#171a22; --panel2:#1e2230; --fg:#e6e9ef; --muted:#9aa3b2;
+    --accent:#4c9aff; --good:#3ddc84; --warn:#f5c518; --bad:#ff5c7a; --line:#2a2f3d;
+    --chip:#2a3140;
   }
   @media (prefers-color-scheme: light){
-    :root{ --bg:#f4f6fb; --panel:#ffffff; --panel2:#f3f5fa; --fg:#171b25; --muted:#667085;
-      --accent:#3b73da; --accent2:#7657d6; --good:#087a55; --warn:#9a6800; --bad:#c9364b; --line:#dde2ec; --chip:#edf1f7; }
+    :root{ --bg:#f5f6fa; --panel:#ffffff; --panel2:#f0f2f8; --fg:#1a1d24; --muted:#5b6472;
+      --accent:#2f7ee5; --good:#0f9d58; --warn:#c98a00; --bad:#d83a52; --line:#e2e5ec; --chip:#e9edf5; }
   }
   :root[data-theme="dark"]{
-    --bg:#0b0d12; --panel:#12151d; --panel2:#191d27; --fg:#edf1f7; --muted:#98a2b3;
-    --accent:#72a5ff; --accent2:#9c7cff; --good:#43dda4; --warn:#f2c46d; --bad:#ff7185; --line:#252a37;
-    --chip:#242a38;
+    --bg:#0f1117; --panel:#171a22; --panel2:#1e2230; --fg:#e6e9ef; --muted:#9aa3b2;
+    --accent:#4c9aff; --good:#3ddc84; --warn:#f5c518; --bad:#ff5c7a; --line:#2a2f3d;
+    --chip:#2a3140;
   }
   :root[data-theme="light"]{
-    --bg:#f4f6fb; --panel:#ffffff; --panel2:#f3f5fa; --fg:#171b25; --muted:#667085;
-    --accent:#3b73da; --accent2:#7657d6; --good:#087a55; --warn:#9a6800; --bad:#c9364b; --line:#dde2ec; --chip:#edf1f7;
+    --bg:#f5f6fa; --panel:#ffffff; --panel2:#f0f2f8; --fg:#1a1d24; --muted:#5b6472;
+    --accent:#2f7ee5; --good:#0f9d58; --warn:#c98a00; --bad:#d83a52; --line:#e2e5ec; --chip:#e9edf5;
   }
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--fg);
-    font:14px/1.55 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-  body:before{content:"";position:fixed;inset:0;pointer-events:none;
-    background:radial-gradient(circle at 15% -10%,color-mix(in srgb,var(--accent) 12%,transparent),transparent 28%),
-               radial-gradient(circle at 90% 10%,color-mix(in srgb,var(--accent2) 8%,transparent),transparent 24%)}
-  .wrap{max-width:1180px;margin:0 auto;padding:28px 24px 48px;position:relative}
-  header{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px}
-  .brand{display:flex;align-items:center;gap:11px}
-  .brand-mark{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
-    background:linear-gradient(135deg,var(--accent),var(--accent2));color:white;font-weight:800;
-    box-shadow:0 8px 24px color-mix(in srgb,var(--accent) 20%,transparent)}
-  h1{font-size:19px;margin:0;letter-spacing:-.02em}
-  .meta{color:var(--muted);font-size:12px;margin-top:2px}
-  .header-actions{display:flex;gap:8px}
-  .btn{border:1px solid var(--line);background:var(--panel);color:var(--fg);border-radius:9px;
-    padding:8px 11px;cursor:pointer;font-size:13px;transition:.16s ease}
-  .btn:hover{border-color:var(--accent);transform:translateY(-1px)}
-  .btn:focus-visible,.copy:focus-visible,.tabs button:focus-visible,input:focus-visible,select:focus-visible{
-    outline:2px solid var(--accent);outline-offset:2px}
-  .card{background:color-mix(in srgb,var(--panel) 96%,transparent);border:1px solid var(--line);border-radius:16px;padding:18px;
-    box-shadow:0 16px 44px rgba(0,0,0,.08)}
-  .card h2{font-size:13px;margin:0 0 12px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
-  .card-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
-  .card-heading h2{margin:0}
-  table{width:100%;border-collapse:separate;border-spacing:0;font-size:13px}
-  th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
-  th{color:var(--muted);font-weight:600;position:sticky;top:0;background:var(--panel);z-index:2}
-  tbody tr{transition:.12s ease}
-  tbody tr:hover{background:var(--panel2)}
+    font:14px/1.5 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:1040px;margin:0 auto;padding:20px}
+  header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+  h1{font-size:20px;margin:0}
+  .meta{color:var(--muted);font-size:12px}
+  .btn{border:1px solid var(--line);background:var(--panel);color:var(--fg);border-radius:8px;
+    padding:7px 12px;cursor:pointer;font-size:13px}
+  .btn:hover{border-color:var(--accent)}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:14px}
+  .card h2{font-size:14px;margin:0 0 10px;color:var(--muted);letter-spacing:.02em}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+  th{color:var(--muted);font-weight:600;position:sticky;top:0;background:var(--panel)}
   td.num{text-align:right;font-variant-numeric:tabular-nums}
-  .chip{display:inline-block;background:var(--chip);border-radius:999px;padding:2px 8px;font-size:11px;color:var(--muted)}
+  .chip{display:inline-block;background:var(--chip);border-radius:6px;padding:1px 7px;font-size:11px;color:var(--muted)}
   .ok{color:var(--good)} .warn{color:var(--warn)} .bad{color:var(--bad)}
   .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-  .copy{border:1px solid var(--line);background:transparent;color:var(--accent);border-radius:8px;
-    padding:6px 9px;cursor:pointer;font-size:12px;text-decoration:none;transition:.14s ease}
-  .copy:hover{background:var(--panel2);border-color:var(--accent)}
-  .copy.primary{background:var(--accent);border-color:var(--accent);color:#08101f;font-weight:700}
-  .copy.primary:hover{filter:brightness(1.05)}
-  .row-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-  input,select{background:var(--panel2);border:1px solid var(--line);color:var(--fg);border-radius:9px;padding:9px 10px;width:100%;
-    transition:border-color .14s ease}
-  input:hover,select:hover{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
-  .grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(280px,.75fr);gap:16px}
-  .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-  @media(max-width:900px){.grid{grid-template-columns:1fr}.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
-  @media(max-width:620px){
-    .wrap{padding:18px 12px 36px}
-    header{align-items:flex-start}
-    .brand-mark{width:34px;height:34px}
-    h1{font-size:17px}
-    .header-actions{gap:6px}
-    .header-actions .btn{padding:8px}
-    .grid3{grid-template-columns:1fr}
-    .card{border-radius:13px;padding:14px}
-  }
+  .copy{border:1px solid var(--line);background:transparent;color:var(--accent);border-radius:6px;
+    padding:2px 8px;cursor:pointer;font-size:12px}
+  .copy:hover{background:var(--panel2)}
+  .row-actions{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+  input,select{background:var(--panel2);border:1px solid var(--line);color:var(--fg);border-radius:8px;padding:8px;width:100%}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  @media(max-width:720px){.grid,.grid3{grid-template-columns:1fr}}
+  .vless-box{background:var(--panel2);border:1px dashed var(--line);border-radius:10px;padding:12px;margin-top:10px}
   .vless-out{font-family:ui-monospace,monospace;word-break:break-all;background:var(--bg);
-    border:1px solid var(--line);border-radius:10px;padding:12px;font-size:12px;margin-top:8px}
+    border:1px solid var(--line);border-radius:8px;padding:10px;font-size:12px;margin-top:8px}
   .hint{color:var(--muted);font-size:12px}
-  .empty{color:var(--muted);padding:28px 14px;text-align:center}
-  .scorebar{height:4px;background:var(--panel2);border-radius:999px;overflow:hidden;width:70px}
-  .scorebar>i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+  .empty{color:var(--muted);padding:14px;text-align:center}
+  .scorebar{height:4px;background:var(--panel2);border-radius:3px;overflow:hidden;width:80px}
+  .scorebar>i{display:block;height:100%;background:var(--accent)}
   .spin{display:inline-block;width:12px;height:12px;border:2px solid var(--line);border-top-color:var(--accent);
     border-radius:50%;animation:sp .8s linear infinite;vertical-align:-2px}
   @keyframes sp{to{transform:rotate(360deg)}}
-  label.f{display:block;font-size:12px;color:var(--muted);margin:9px 0 5px}
-  .tabs{display:inline-flex;gap:4px;margin:18px 0 10px;padding:4px;background:var(--panel);border:1px solid var(--line);border-radius:11px}
-  .tabs button{border:0;background:transparent;color:var(--muted);
-    border-radius:7px;padding:7px 12px;cursor:pointer}
-  .tabs button.active{color:var(--fg);background:var(--panel2);box-shadow:0 1px 4px rgba(0,0,0,.12)}
-  .note{background:color-mix(in srgb,var(--warn) 7%,var(--panel2));border:1px solid color-mix(in srgb,var(--warn) 22%,var(--line));border-radius:10px;
-    padding:10px 12px;font-size:12px;color:var(--muted);margin-top:12px}
+  label.f{display:block;font-size:12px;color:var(--muted);margin:8px 0 4px}
+  .tabs{display:flex;gap:6px;margin-bottom:10px}
+  .tabs button{border:1px solid var(--line);background:var(--panel);color:var(--muted);
+    border-radius:8px;padding:6px 12px;cursor:pointer}
+  .tabs button.active{color:var(--fg);border-color:var(--accent)}
+  .note{background:var(--panel2);border-left:3px solid var(--warn);border-radius:8px;
+    padding:10px;font-size:12px;color:var(--muted);margin-top:10px}
   .err{color:var(--bad);font-size:12px;margin-top:6px}
   .ck{display:flex;gap:6px;align-items:center;font-size:13px}
   .ck input{width:auto}
-  #freshbanner{border-radius:11px;padding:10px 14px;font-size:13px;margin:0 0 16px;border:1px solid var(--line)}
+  #freshbanner{border-radius:10px;padding:10px 14px;font-size:13px;margin-top:14px;border:1px solid var(--line)}
   #freshbanner.fresh{background:color-mix(in srgb,var(--good) 12%,transparent);border-color:var(--good);color:var(--good)}
   #freshbanner.stale{background:color-mix(in srgb,var(--warn) 12%,transparent);border-color:var(--warn);color:var(--warn)}
   #freshbanner.expired{background:color-mix(in srgb,var(--bad) 12%,transparent);border-color:var(--bad);color:var(--bad)}
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:12px}
   @media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}}
-  .stat{background:var(--panel2);border:1px solid var(--line);border-radius:11px;padding:12px;text-align:center}
-  .stat b{display:block;font-size:20px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+  .stat{background:var(--panel2);border-radius:10px;padding:10px;text-align:center}
+  .stat b{display:block;font-size:18px;font-variant-numeric:tabular-nums}
   .stat span{font-size:11px;color:var(--muted)}
   .toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
-  .toolbar select{width:auto;min-width:120px;padding:7px 9px;font-size:12px}
-  .tablewrap{overflow:auto;max-height:520px;border:1px solid var(--line);border-radius:11px}
-  .footer-note{text-align:center;border-top:1px solid var(--line);padding-top:18px}
+  .toolbar select{width:auto;min-width:120px;padding:6px 8px;font-size:12px}
+  .tablewrap{overflow-x:auto}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <div class="brand">
-      <div class="brand-mark">IP</div>
-      <div>
-        <h1>GH Deploy · 优选 IP</h1>
-        <div class="meta" id="meta">加载中…</div>
-      </div>
+    <div>
+      <h1>GH Deploy · 优选 IP</h1>
+      <div class="meta" id="meta">加载中…</div>
     </div>
-    <div class="header-actions">
+    <div class="row-actions">
       <button class="btn" id="theme">🌓 主题</button>
       <button class="btn" id="refresh"><span class="spin" style="display:none" id="spin"></span> 刷新</button>
     </div>
@@ -131,14 +99,11 @@
 
   <div id="freshbanner" style="display:none"></div>
 
-  <div class="grid">
   <div class="card">
-    <div class="card-heading">
-      <h2>生成订阅链接</h2>
-    </div>
+    <h2>生成订阅链接</h2>
     <div class="hint">全部在你的浏览器本地完成：IP 来自本页扫描数据，UUID / SNI 等参数由你自行填写（须与你自己的服务器/Worker 配置一致）。
       生成的链接不会上传到任何服务器或仓库。</div>
-    <div class="grid3" style="grid-template-columns:1fr;margin-top:10px">
+    <div class="grid3" style="margin-top:10px">
       <div>
         <label class="f">IP（Top 榜选择，可手动覆盖）</label>
         <input id="ip" list="iplist" placeholder="104.16.0.1">
@@ -190,7 +155,7 @@
       </div>
     </div>
     <div class="row-actions" style="margin-top:10px">
-      <button class="copy primary" id="gen">生成单条链接</button>
+      <button class="copy" id="gen">生成单条链接</button>
       <button class="copy" id="genbatch">生成批量订阅（Base64）</button>
     </div>
     <div id="genmsg" class="hint" style="margin-top:6px"></div>
@@ -204,10 +169,7 @@
   </div>
 
   <div class="card">
-    <div class="card-heading">
-      <h2>加密档案</h2>
-      <span class="hint">可选</span>
-    </div>
+    <h2>加密档案 <span class="hint">（本地保存 / 换设备迁移，可选）</span></h2>
     <div class="hint">档案 = 当前表单参数 + 批量链接，用 AES-256-GCM 加密（PBKDF2 60 万轮）。
       明文只在你浏览器内存中出现，密文存本机 localStorage 或 .vlessbox 文件，任何服务器都接触不到。</div>
     <div id="restorebox" style="display:none">
@@ -239,11 +201,10 @@
     </div>
     <div id="encmsg" class="hint" style="margin-top:8px"></div>
   </div>
-  </div>
 
   <div class="tabs">
-    <button class="active" data-tab="scan" role="tab" aria-selected="true">扫描结果</button>
-    <button data-tab="speed" role="tab" aria-selected="false">测速结果</button>
+    <button class="active" data-tab="scan">扫描结果</button>
+    <button data-tab="speed">测速结果</button>
   </div>
 
   <div class="card" id="tab-scan">
@@ -267,7 +228,7 @@
     <div class="tablewrap"><div id="speedbody"></div></div>
   </div>
 
-  <p class="hint footer-note" style="margin-top:16px">
+  <p class="hint" style="margin-top:16px">
     本页为纯静态站点（GitHub Pages），无后端：你填写的一切只在浏览器本地处理，不会上传。
     数据由 GitHub Actions 自动更新，来自仓库 <code>output/</code>。
     测速需在已挂 self-hosted runner 的环境运行（<code>speed-test.yml</code>）。
@@ -329,25 +290,7 @@ function renderBanner(){
   }
 }
 
-async function copy(text, button){
-  try{
-    await navigator.clipboard.writeText(text);
-  }catch{
-    const ta = document.createElement("textarea");
-    ta.value = text;
-    ta.style.position = "fixed";
-    ta.style.opacity = "0";
-    document.body.appendChild(ta);
-    ta.select();
-    document.execCommand("copy");
-    ta.remove();
-  }
-  if(button){
-    const label = button.textContent;
-    button.textContent = "已复制";
-    setTimeout(()=>{ button.textContent = label; }, 1200);
-  }
-}
+function copy(text){ navigator.clipboard?.writeText(text).catch(()=>{}); }
 
 function filteredTop(){
   let rows = state.top;
@@ -399,16 +342,12 @@ function renderScan(){
       <td><span class="chip">${r.loc||"UNK"}</span></td>
       <td class="num ${delayCls(r.delay_ms)}">${r.delay_ms} ms</td>
       <td class="num">${r.score}<div class="scorebar" style="margin-top:3px"><i style="width:${pct}%"></i></div></td>
-      <td><button class="copy" data-ip="${r.ip}">使用此 IP</button></td>
+      <td><button class="copy" data-ip="${r.ip}">复制 IP</button></td>
     </tr>`;
   });
   h += `</tbody></table>`;
   el.innerHTML = h;
-  el.querySelectorAll("[data-ip]").forEach(b=>b.onclick=()=>{
-    $("#ip").value = b.dataset.ip;
-    $("#ip").scrollIntoView({ behavior:"smooth", block:"center" });
-    $("#ip").focus({ preventScroll:true });
-  });
+  el.querySelectorAll("[data-ip]").forEach(b=>b.onclick=()=>copy(b.dataset.ip));
 }
 
 function renderSpeed(){
@@ -658,9 +597,9 @@ function toggleTheme(){
 
 $("#gen").onclick = genSingle;
 $("#genbatch").onclick = genBatch;
-$("#copy1").onclick = e => copy($("#vlessout").textContent, e.currentTarget);
-$("#copy2").onclick = e => copy($("#batchout").textContent, e.currentTarget);
-$("#copyall").onclick = e => copy(state.top.map(r=>r.ip).join("\n"), e.currentTarget);
+$("#copy1").onclick = ()=>copy($("#vlessout").textContent);
+$("#copy2").onclick = ()=>copy($("#batchout").textContent);
+$("#copyall").onclick = ()=>copy(state.top.map(r=>r.ip).join("\n"));
 $("#transport").onchange = syncFields;
 $("#floc").onchange = ()=>{ state.filter.loc = $("#floc").value; renderScan(); };
 $("#fsort").onchange = ()=>{ state.filter.sort = $("#fsort").value; renderScan(); };
@@ -674,7 +613,6 @@ document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{
   document.querySelectorAll(".tabs button").forEach(x=>x.classList.remove("active"));
   b.classList.add("active");
   const t=b.dataset.tab;
-  document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected", x === b ? "true" : "false"));
   $("#tab-scan").style.display = t==="scan"?"":"none";
   $("#tab-speed").style.display = t==="speed"?"":"none";
 });
